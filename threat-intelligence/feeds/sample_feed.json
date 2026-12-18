@@ -1,0 +1,38 @@
+{
+  "feed_name": "local_curated",
+  "description": "Safe RFC 2606 (.test / .example) demo threat intelligence feed for offline setup and testing.",
+  "indicators": [
+    {
+      "indicator_type": "domain",
+      "value": "phishing-bank.test",
+      "threat_type": "phishing",
+      "severity": "critical",
+      "confidence": 96,
+      "description": "Demo rural banking credential phishing domain."
+    },
+    {
+      "indicator_type": "domain",
+      "value": "malware-drop.example",
+      "threat_type": "malware_download",
+      "severity": "critical",
+      "confidence": 95,
+      "description": "Demo malicious APK distribution domain."
+    },
+    {
+      "indicator_type": "url",
+      "value": "http://credential-harvest.test/verify-kyc",
+      "threat_type": "phishing",
+      "severity": "high",
+      "confidence": 93,
+      "description": "Demo KYC credential harvesting URL."
+    },
+    {
+      "indicator_type": "url",
+      "value": "https://fake-subsidy-claim.test/apk/update.apk",
+      "threat_type": "malware_download",
+      "severity": "critical",
+      "confidence": 94,
+      "description": "Demo fraudulent subsidy APK drop URL."
+    }
+  ]
+}
